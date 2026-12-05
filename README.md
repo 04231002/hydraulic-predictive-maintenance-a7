@@ -1,4 +1,4 @@
-# Hydraulic Predictive Maintenance (Kelompok 7A)
+# Hydraulic Predictive Maintenance (Kelompok A7)
 
 Repositori kode eksperimen deteksi dini degradasi komponen sistem hidrolik berbasis **1D-CNN** dengan optimasi **GA**, **PSO**, dan **Fuzzy Logic**.
 
