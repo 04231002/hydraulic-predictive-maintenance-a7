@@ -4,3 +4,5 @@ pandas
 scikit-learn
 tensorflow
 joblib
+matplotlib
+matplotlib-venn
